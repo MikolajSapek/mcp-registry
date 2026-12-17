@@ -1,0 +1,19 @@
+name: dojazdomat
+type: remote
+meta:
+  category: search
+  tags:
+    - warsaw
+    - krakow
+    - rent
+    - commute
+    - remote
+about:
+  title: Dojazdomat
+  description: Warsaw and Kraków commute times, rent medians and ad links; rank offices from staff postcodes.
+  icon: https://raw.githubusercontent.com/MikolajSapek/dojazdomat-mcp/main/assets/logo.svg
+source:
+  project: https://github.com/MikolajSapek/dojazdomat-mcp
+remote:
+  transport_type: streamable-http
+  url: https://dojazdomat.pl/mcp
